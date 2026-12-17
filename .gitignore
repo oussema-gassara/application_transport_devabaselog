@@ -10,3 +10,9 @@ backups/
 .idea/
 .DS_Store
 Thumbs.db
+# Node-RED - fichiers sensibles
+nodered/.secrets
+nodered/certs/*.key
+nodered/certs/*.csr
+nodered/certs/*.srl
+nodered/flows_cred.json
