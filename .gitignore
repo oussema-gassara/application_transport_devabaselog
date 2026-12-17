@@ -16,3 +16,17 @@ nodered/certs/*.key
 nodered/certs/*.csr
 nodered/certs/*.srl
 nodered/flows_cred.json
+.gitignore.additions
+# Docker : jamais de secrets ni de donnees locales
+.env
+!.env.example
+mysql_data/
+
+# Node-RED : fichiers sensibles ou generes
+nodered/.sessions.json
+nodered/.config.users.json*
+nodered/*.backup
+nodered/certs/
+
+# Build frontend genere par Vite
+backend/public/assets/
