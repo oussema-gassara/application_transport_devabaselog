@@ -16,7 +16,6 @@ nodered/certs/*.key
 nodered/certs/*.csr
 nodered/certs/*.srl
 nodered/flows_cred.json
-.gitignore.additions
 # Docker : jamais de secrets ni de donnees locales
 .env
 !.env.example
